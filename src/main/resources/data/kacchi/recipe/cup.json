@@ -3,9 +3,9 @@
   "cookingtime": 400,
   "experience": 0.35,
   "ingredient": {
-    "item": "kacchi:uncookedcup"
+    "item": "kacchi:clay_cup"
   },
   "result": {
-    "id": "kacchi:cup"
+    "id": "kacchi:chai_cup"
   }
 }

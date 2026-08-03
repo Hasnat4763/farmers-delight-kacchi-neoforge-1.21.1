@@ -1,15 +1,15 @@
 {
   "type": "farmersdelight:cooking",
   "ingredients": [
-    {"item":  "minecraft:milk_bucket"},
+    {"item":  "farmersdelight:milk_bottle"},
     {"item": "kacchi:chai_leaves"}
   ],
   "result": {
-    "id": "kacchi:chai_bucket",
+    "id": "kacchi:dudh_chai",
     "count": 1
   },
   "container": {
-    "id": "minecraft:bucket"
+    "id": "kacchi:chai_cup"
   },
   "cookingtime": 600,
   "experience": 0.5

@@ -1,6 +1,9 @@
 {
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "kacchi:item/yogurt"
-  }
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"texture_size": [64, 64],
+	"textures": {
+		"layer0": "kacchi:item/yogurt"
+	}
 }

@@ -12,6 +12,7 @@ public class ModFoods {
             .effect(()-> new MobEffectInstance(MobEffects.HEALTH_BOOST,10000,2),1.0f)
             .effect(()-> new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 1000, 3),1.0f)
             .effect(()-> new MobEffectInstance(MobEffects.REGENERATION, 10000, 3),1.0f)
+            .usingConvertsTo(Items.BOWL)
             .build();
 
     public static final FoodProperties YOGURT = new FoodProperties.Builder()
@@ -26,6 +27,7 @@ public class ModFoods {
             .saturationModifier(2f)
             .effect(()-> new MobEffectInstance(MobEffects.DOLPHINS_GRACE, 30000,1), 1f)
             .effect(()-> new MobEffectInstance(MobEffects.CONDUIT_POWER, 30000, 2), 1f)
+            .usingConvertsTo(Items.BOWL)
             .build();
 
     public static final FoodProperties CHICKBIR = new FoodProperties.Builder()
@@ -33,11 +35,19 @@ public class ModFoods {
             .saturationModifier(5f)
             .effect(()-> new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 10000, 1),1f)
             .effect(()-> new MobEffectInstance(MobEffects.LUCK, 10000, 10), 1f)
+            .usingConvertsTo(Items.BOWL)
             .build();
     public static final FoodProperties PANTAVAAT = new FoodProperties.Builder()
             .nutrition(2)
             .saturationModifier(2f)
             .effect(()-> new MobEffectInstance(MobEffects.CONFUSION, 1000, 1),1f)
+            .usingConvertsTo(Items.BOWL)
             .build();
 
+    public static final FoodProperties MILKTEA = new FoodProperties.Builder()
+            .nutrition(2)
+            .saturationModifier(2f)
+            .effect(()-> new MobEffectInstance(MobEffects.LUCK, 10000, 10), 1f)
+            .alwaysEdible()
+            .build();
 }

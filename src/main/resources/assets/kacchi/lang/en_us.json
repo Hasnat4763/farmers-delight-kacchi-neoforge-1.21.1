@@ -1,16 +1,18 @@
 {
   "itemGroup.kacchi": "Farmer's Delight: Kacchi",
+  "entity.kacchi.hilsa": "Hilsa",
   "item.kacchi.kacchi": "Kacchi Biryani",
   "item.kacchi.masala": "Kacchi Masala",
   "item.kacchi.chickbir": "Chicken Biryani",
   "item.kacchi.machvaat": "Mach Vaat",
   "item.kacchi.pantavaat": "Panta Vaat",
-  "item.kacchi.cup": "Earthen Cup",
-  "item.kacchi.uncookedcup": "Raw Earthen Cup",
-  "item.kacchi.yogurt": "Misti Doi",
+  "item.kacchi.yogurt": "Sweet Yogurt",
   "item.kacchi.chopped_potato": "Chopped Potato",
   "item.kacchi.chai_seeds": "Chai Seeds",
   "item.kacchi.chai_leaves": "Chai Leaves",
   "item.kacchi.chai_bucket": "Chai Bucket",
+  "item.kacchi.milk_tea": "Milk Tea",
+  "item.kacchi.tea_cup": "Tea Cup",
+  "item.kacchi.raw_hilsa": "Raw Hilsa",
   "block.kacchi.chai_crop": "Chai Crop"
 }

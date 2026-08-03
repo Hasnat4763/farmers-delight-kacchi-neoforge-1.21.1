@@ -1,12 +1,9 @@
 package com.hasnat4763.kacchi;
 
 import com.hasnat4763.kacchi.block.ModBlocks;
-import com.hasnat4763.kacchi.fluids.ModFluidTypes;
-import com.hasnat4763.kacchi.fluids.ModFluids;
+import com.hasnat4763.kacchi.entity.ModEntities;
 import com.hasnat4763.kacchi.item.ModCreativeModeTabs;
 import com.hasnat4763.kacchi.item.ModItems;
-import net.minecraft.client.renderer.ItemBlockRenderTypes;
-import net.minecraft.client.renderer.RenderType;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -36,21 +33,17 @@ public class kacchi {
         ModItems.register(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
         ModBlocks.register(modEventBus);
-        ModFluidTypes.register(modEventBus);
-        ModFluids.register(modEventBus);
+        ModEntities.ENTITY_TYPES.register(modEventBus);
+        modEventBus.addListener(ModEntityEvents::registerAttributes);
 
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
         // Some common setup code
         LOGGER.info("HELLO FROM COMMON SETUP");
-        ItemBlockRenderTypes.setRenderLayer(ModFluids.SOURCE_CHAI_FLUID.get(), RenderType.translucent());
-        ItemBlockRenderTypes.setRenderLayer(ModFluids.FLOWING_CHAI_FLUID.get(), RenderType.translucent());
 
 
     }
-
-
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {

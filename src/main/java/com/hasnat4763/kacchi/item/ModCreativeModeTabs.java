@@ -26,13 +26,14 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.MACHVAAT.get());
                         output.accept(ModItems.PANTAVAAT.get());
                         output.accept(ModItems.YOGURT.get());
-                        output.accept(ModItems.CUP.get());
-                        output.accept(ModItems.UNCOOKEDCUP.get());
                         output.accept(ModItems.MASALA.get());
                         output.accept(ModItems.CHOPPED_POTATO.get());
                         output.accept(ModItems.CHAI_SEEDS.get());
                         output.accept(ModItems.CHAI_LEAVES.get());
-                        output.accept(ModItems.CHAI_BUCKET.get());
+                        output.accept(ModItems.MILK_TEA.get());
+                        output.accept(ModItems.TEA_CUP.get());
+                        output.accept(ModItems.CLAY_CUP.get());
+                        output.accept(ModItems.RAW_HILSA.get());
                     }))
                     .build()
     );

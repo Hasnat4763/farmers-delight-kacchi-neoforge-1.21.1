@@ -34,6 +34,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.TEA_CUP.get());
                         output.accept(ModItems.CLAY_CUP.get());
                         output.accept(ModItems.RAW_HILSA.get());
+                        output.accept(ModItems.COOKED_HILSA.get());
+                        output.accept(ModItems.HILSA_SPAWN_EGG.get());
                     }))
                     .build()
     );

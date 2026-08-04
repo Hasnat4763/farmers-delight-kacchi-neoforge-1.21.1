@@ -14,5 +14,7 @@
   "item.kacchi.milk_tea": "Milk Tea",
   "item.kacchi.tea_cup": "Tea Cup",
   "item.kacchi.raw_hilsa": "Raw Hilsa",
-  "block.kacchi.chai_crop": "Chai Crop"
+  "item.kacchi.cooked_hilsa": "Cooked Hilsa",
+  "item.kacchi.hilsa_spawn_egg": "Hilsa Spawn Egg",
+  "block.kacchi.chai_crop": "Tea Crop"
 }

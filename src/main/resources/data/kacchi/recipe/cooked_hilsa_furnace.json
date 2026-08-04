@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "show_notification": true,
+  "category": "food",
+  "ingredient": {
+    "item": "kacchi:raw_hilsa"
+  },
+  "result": {
+    "id": "kacchi:cooked_hilsa",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -5,11 +5,11 @@
     {"item": "kacchi:chai_leaves"}
   ],
   "result": {
-    "id": "kacchi:dudh_chai",
+    "id": "kacchi:milk_tea",
     "count": 1
   },
   "container": {
-    "id": "kacchi:chai_cup"
+    "id": "kacchi:cup"
   },
   "cookingtime": 600,
   "experience": 0.5

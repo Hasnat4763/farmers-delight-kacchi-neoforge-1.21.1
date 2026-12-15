@@ -11,6 +11,7 @@ import net.neoforged.neoforge.common.DeferredSpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import vectorwing.farmersdelight.common.item.ConsumableItem;
+import vectorwing.farmersdelight.common.item.DrinkableItem;
 
 import static com.hasnat4763.kacchi.entity.ModEntities.HILSA;
 import static com.hasnat4763.kacchi.kacchi.LOGGER;
@@ -42,7 +43,7 @@ public class ModItems {
     public static final DeferredItem<Item> COOKED_HILSA = ITEMS.register("cooked_hilsa",
             ()-> new Item(new Item.Properties().stacksTo(64).food(Foods.COOKED_COD)));
     public static final DeferredItem<Item> MILK_TEA = ITEMS.register("milk_tea",
-            ()-> new ConsumableItem(new Item.Properties().stacksTo(1).food(ModFoods.MILKTEA).craftRemainder(TEA_CUP.get())));
+            ()-> new DrinkableItem(new Item.Properties().stacksTo(1).food(ModFoods.MILKTEA).craftRemainder(TEA_CUP.get())));
     public static final DeferredItem<Item> YOGURT = ITEMS.register("yogurt",
             ()-> new ConsumableItem(new Item.Properties().stacksTo(16).food(ModFoods.YOGURT).craftRemainder(Items.BOWL)));
     public static final DeferredItem<Item> HILSA_SPAWN_EGG = ITEMS.register("hilsa_spawn_egg",

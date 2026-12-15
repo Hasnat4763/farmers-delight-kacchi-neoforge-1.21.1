@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "KACCHI_DRINKING",
+      "constructor": "(ZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/hasnat4763/kacchi/kacchiClient",
+        "field": "DRINKING_PROXY"
+      }
+    }
+  ]
+}

@@ -17,8 +17,6 @@ import static com.hasnat4763.kacchi.kacchi.LOGGER;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(kacchi.MODID);
-
-
     public static final DeferredItem<Item> KACCHI = ITEMS.register("kacchi",
             () -> new Item(new Item.Properties().stacksTo(64).food(ModFoods.KACCHI)));
     public static final DeferredItem<Item> MASALA = ITEMS.register("masala",
@@ -49,7 +47,6 @@ public class ModItems {
             ()-> new ConsumableItem(new Item.Properties().stacksTo(16).food(ModFoods.YOGURT).craftRemainder(Items.BOWL)));
     public static final DeferredItem<Item> HILSA_SPAWN_EGG = ITEMS.register("hilsa_spawn_egg",
             () -> new DeferredSpawnEggItem(HILSA, 0xD4D7DF, 0x3C4E5A, new Item.Properties().stacksTo(64)));
-
     public static void register(IEventBus eventbus) {
         LOGGER.info("Registering Items for " + kacchi.MODID);
         ITEMS.register(eventbus);

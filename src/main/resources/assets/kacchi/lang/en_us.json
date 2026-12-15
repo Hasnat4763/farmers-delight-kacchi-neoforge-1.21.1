@@ -10,11 +10,16 @@
   "item.kacchi.chopped_potato": "Chopped Potato",
   "item.kacchi.chai_seeds": "Chai Seeds",
   "item.kacchi.chai_leaves": "Chai Leaves",
-  "item.kacchi.chai_bucket": "Chai Bucket",
+  "item.kacchi.clay_cup": "Clay Cup",
   "item.kacchi.milk_tea": "Milk Tea",
   "item.kacchi.tea_cup": "Tea Cup",
   "item.kacchi.raw_hilsa": "Raw Hilsa",
   "item.kacchi.cooked_hilsa": "Cooked Hilsa",
   "item.kacchi.hilsa_spawn_egg": "Hilsa Spawn Egg",
-  "block.kacchi.chai_crop": "Tea Crop"
+  "block.kacchi.chai_crop": "Tea Crop",
+  "jei.kacchi.masala.info": "Kacchi Masala cannot be crafted. Buy it from a Farmer villager for 5 emeralds, then use it to cook Kacchi Biryani in a cooking pot.",
+  "jei.kacchi.chai_crop.info": "Wild tea bushes grow in jungle, sparse jungle, and bamboo jungle biomes. Harvest a mature bush for Chai Leaves and Chai Seeds, or plant Chai Seeds on farmland to farm your own.",
+  "jei.kacchi.chai_seeds.info": "Plant Chai Seeds on farmland to grow a tea crop. Mature crops drop extra seeds when harvested.",
+  "jei.kacchi.chai_leaves.info": "Harvest a fully grown tea crop (age 3) to collect Chai Leaves. Cook them with a Milk Bottle in a cooking pot, using a Tea Cup as the container, to make Milk Tea.",
+  "jei.kacchi.raw_hilsa.info": "Catch Raw Hilsa while fishing, or hunt the Hilsa fish that spawns in oceans and rivers. Smelt, smoke, or campfire-cook it into Cooked Hilsa."
 }

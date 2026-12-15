@@ -33,7 +33,7 @@ public class kacchi {
         ModItems.register(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
         ModBlocks.register(modEventBus);
-        ModEntities.ENTITY_TYPES.register(modEventBus);
+        ModEntities.register(modEventBus);
         modEventBus.addListener(ModEntityEvents::registerAttributes);
 
     }

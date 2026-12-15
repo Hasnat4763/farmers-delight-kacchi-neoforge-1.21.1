@@ -2,15 +2,20 @@ package com.hasnat4763.kacchi.block;
 
 import com.hasnat4763.kacchi.item.ModItems;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.ItemLike;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.FarmBlock;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.neoforged.neoforge.common.util.TriState;
 
 public class ChaiCropBlock extends CropBlock {
 
@@ -35,6 +40,22 @@ public class ChaiCropBlock extends CropBlock {
     @Override
     protected IntegerProperty getAgeProperty() {
         return AGE;
+    }
+
+    // Tea is a perennial shrub, not a grain crop: like vanilla bushes it can grow wild
+    // on grass/dirt (farmland still grows it fastest), so survival only checks the soil.
+    @Override
+    protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos) {
+        return state.is(BlockTags.DIRT) || state.getBlock() instanceof FarmBlock;
+    }
+
+    @Override
+    protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
+        BlockPos belowPos = pos.below();
+        BlockState belowState = level.getBlockState(belowPos);
+        TriState soilDecision = belowState.canSustainPlant(level, belowPos, Direction.UP, state);
+        if (!soilDecision.isDefault()) return soilDecision.isTrue();
+        return mayPlaceOn(belowState, level, belowPos);
     }
 
     @Override

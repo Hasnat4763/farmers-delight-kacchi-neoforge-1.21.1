@@ -4,6 +4,7 @@ import com.hasnat4763.kacchi.entity.Hilsa.HilsaEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
@@ -23,5 +24,7 @@ public class ModEntities {
                             .sized(0.5F, 0.3F)
                             .build("hilsa"));
 
-
+    public static void register(IEventBus eventBus) {
+        ENTITY_TYPES.register(eventBus);
+    }
 }

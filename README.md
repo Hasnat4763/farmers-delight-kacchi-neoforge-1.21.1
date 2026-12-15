@@ -46,4 +46,4 @@ Download the jar for your version and put it in your `mods` folder, along with t
 ## Issues
 
 If you have any issues, email me or open a new issue in this repository:
-https://github.com/Hasnat4763/farmers-delight-kacchi-forge-1.21.1-52.1.6/issues
+https://github.com/Hasnat4763/farmers-delight-kacchi-neoforge-1.21.1/issues

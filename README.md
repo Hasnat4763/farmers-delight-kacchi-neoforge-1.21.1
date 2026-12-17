@@ -47,3 +47,10 @@ Download the jar for your version and put it in your `mods` folder, along with t
 
 If you have any issues, email me or open a new issue in this repository:
 https://github.com/Hasnat4763/farmers-delight-kacchi-neoforge-1.21.1/issues
+
+## Previous versions
+
+The original Minecraft 1.20.1 (Forge) version of this mod lives in a separate repository:
+https://github.com/Hasnat4763/Farmers_Delight_Kacchi
+
+This repository is the current NeoForge (1.21.1+) codebase.

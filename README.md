@@ -10,11 +10,17 @@ This is an updated version of my first mod, "Farmer's Delight: Kacchi", rebuilt 
 
 - **Dishes** (cooked in a Farmer's Delight cooking pot unless noted): Kacchi Biryani, Chicken Biryani, Mach Vaat (cooked fish + rice), Panta Vaat (rice + water), Sweet Yogurt, and Milk Tea
 - **Ingredients:** Kacchi Masala, Chopped Potato (cutting board), Chai Leaves
-- **Tea crop:** plant Chai Seeds on farmland, or find mature wild tea bushes spawning naturally in **jungle, sparse jungle, and bamboo jungle** biomes. Harvest mature bushes for Chai Leaves and Chai Seeds, then cook Milk Tea in a Tea Cup
+- **Tea crop:** plant Chai Seeds on farmland, or find mature wild tea bushes spawning naturally in **jungle, sparse jungle, and bamboo jungle** biomes. Harvest mature bushes for Chai Leaves and Chai Seeds, then cook Milk Tea in a Tea Cup. Milk Tea has a proper drinking animation in both first and third person
 - **Cups:** shape a Clay Cup from a clay ball and smelt it into a Tea Cup
-- **Hilsa:** a new fish that spawns in oceans and rivers — hunt it or catch Raw Hilsa by fishing, then cook it in a furnace, smoker, or campfire
+- **Hilsa:** a new fish that spawns in oceans, rivers, and mangrove swamps — hunt it or catch Raw Hilsa by fishing, then cook it in a furnace, smoker, or campfire
 - **Villager trades:** Farmers sell Kacchi Masala (5 emeralds), Butchers sell ready-made Kacchi Biryani (30 emeralds)
 - **JEI info pages** (optional): explains where to find things that aren't crafted — masala, wild tea, and Hilsa. Farmer's Delight recipes show in JEI as usual
+
+## Getting started
+
+- **Masala** can't be crafted — buy it from a Farmer villager for 5 emeralds
+- **Tea:** look for flowering tea bushes in jungles, or plant Chai Seeds you get from harvesting them
+- **Hilsa:** go fishing, or hunt Hilsa fish in oceans and rivers
 
 ## Requirements
 
@@ -33,15 +39,14 @@ Download the jar for your version and put it in your `mods` folder, along with t
 
 ## Changelog
 
-### 4.1.0
+See [CHANGELOG.md](CHANGELOG.md). Latest release: **4.1.0**.
 
-- Fixed Clay Cup / Tea Cup / Milk Tea recipes (they referenced old, removed item names)
-- Added the missing "Clay Cup" name
-- Removed the abandoned placeable Chai fluid (and its leftover "Chai Bucket" entry)
-- Hilsa can now be caught while fishing
-- Wild Chai Crop now spawns naturally in jungle biomes
-- Added JEI info pages; JEI is now an optional dependency
-- Relaxed the Farmer's Delight version requirement
+## Credits
+
+- **Farmer's Delight** by vectorwing — required dependency, and the base for the cooking pot / cutting board recipes in this mod
+- Mod by **Abul Hasnat**
+
+Licensed under the MIT License — see [LICENSE](LICENSE).
 
 ## Issues
 
